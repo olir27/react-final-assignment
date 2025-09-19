@@ -1,0 +1,22 @@
+
+#text-image{
+    display: flex;
+    margin-top: 75px;
+}
+#about-image{
+    width: 700px;
+    height: 700px;
+    border-bottom-right-radius: 250px;
+    border-top-left-radius: 200px;
+    border-top-right-radius: 50px;
+    border-bottom-left-radius: 50px;
+}
+#abouttext{
+font-size: 90px;
+    margin-left: 100px;
+    margin-top: 50px;
+
+}
+#about{
+    padding-bottom: 30px;
+}

@@ -1,0 +1,156 @@
+.heading{
+  font-size: 50px;
+  text-align: center;
+  margin-top: 30px;
+  margin-left: 50px;
+  color: rgb(23, 92, 170);
+}
+.main1{
+  display: flex;
+  padding: 50px;
+}
+#image{
+  width: 500px;
+  height: 500px;
+  margin-left: 300px;
+  border-color:rgb(42, 126, 165);
+  border-style: solid;
+  border-width: 1px;
+  padding: 10px;
+  border-top-right-radius: 50px;
+  border-top-left-radius: 50px;
+  border-bottom-left-radius: 50px;
+  border-bottom-right-radius: 50px;
+}
+nav{
+  background-color: rgb(70, 195, 218);
+}
+#about{
+  font-size: 22px;
+  margin-left: 60px;
+  margin-top: 20px;
+  font-family:'Times New Roman', Times, serif;
+}
+
+#mainbtn{
+  font-size: 21px;
+  font-family:'Times New Roman', Times, serif;
+  margin-top: 40px;
+  
+}
+#btn2{
+  background-color: rgb(240, 184, 79);
+  padding: 10px;
+  border-radius: 5px;
+  
+}
+#btn1{
+  background-color: rgb(240, 184, 79);
+  padding: 10px;
+  border-radius: 5px;
+}
+#btn3{
+  background-color: rgb(240, 184, 79);
+  padding: 10px;
+  border-radius: 5px;
+}
+hr{
+  margin-top: 20px;
+  border-style:dashed;
+  border-color: rgb(54, 43, 209);
+  
+}
+#card{
+ 
+  display: flex;
+  background-color: rgb(53, 112, 122);
+  padding-bottom: 30px;
+}
+#courses{
+  margin-left: 70px;
+  margin-top: 50px;
+  padding: 15px;
+  background-color: rgb(221, 225, 230);
+  width: 400px;
+  border-radius: 100px;
+  font-family:serif;
+}
+#centers{
+   margin-left: 50px;
+  margin-top: 50px;
+  padding: 10px;
+  background-color: rgb(221, 225, 230);
+  width: 400px;
+   border-radius: 100px;
+    font-family:serif;
+  
+}
+ul{
+  color:rgb(166, 27, 185);
+}
+#logos{
+  display: flex;
+  margin-top:80px;
+  background-color: white;
+  padding: 30px;
+  margin-left: 100px;
+  margin-right: 110px;
+  padding-left: 50px;
+  padding-right: 50px;
+  margin-bottom: 70px;
+}
+#img1{
+   width: 150px;
+  height: 150px;
+  margin-left: 200px;
+
+}
+#img2{
+   width: 150px;
+  height: 150px;
+
+}
+#img3{
+  width: 150px;
+  height: 150px;
+
+}
+#img4{
+  width: 150px;
+  height: 150px;
+  
+
+}
+#home{
+  background-color: rgb(246, 251, 252);
+  padding: 50px;
+}
+#sociallogo{
+  margin-left: 200px;
+  margin-top: 100px;
+  padding: 20px;
+
+ 
+  border-radius: 50px;
+  font-family:serif;
+}
+#logoss{
+  /* width: 450px;
+  height: 100px; */
+}
+#logo1,#logo2,#logo3,#logo4{
+   width:80px ;
+   height:80px ;
+}
+
+#uki{
+  margin-top: 50px;
+  margin-left: 280px;
+  background-color: rgb(7, 148, 38);
+  margin-right: 300px;
+  text-align: center;
+  padding: 15px;
+  font-size: 18px;
+  color:white;
+  border-radius: 5px;
+}

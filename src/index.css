@@ -1,0 +1,38 @@
+#name,#age,#course,#email{
+  font-size: 15px;
+  border-bottom: 1px;
+  border-style: solid;
+}
+label{
+  font-size: 20px;
+}
+#add{
+margin-top: 190px;
+margin-left: 310px;
+font-size: 50px;
+color: rgb(9, 179, 74);
+}
+#add1{
+font-size: 20px;
+margin-left: 260px;
+color: brown;
+
+}
+form{
+  margin-left: 100px;
+  margin-top: 130px;
+  border-color: rgb(235, 206, 77);
+ border-width: 5px;
+ border-radius: 5px;
+}
+#btn-studentform{
+  background-color: rgb(7, 7, 248);
+  width: 500px;
+  margin-top: 20px;
+  height: 40px;
+  color: white;
+  border-radius: 10px;
+ 
+}
+
+

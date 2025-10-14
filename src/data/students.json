@@ -1,5 +1,5 @@
 [
-  { "id": 1, "name": "olir", "age": 23,"email":"jolir@gmail.com","course":"Html" },
-  { "id": 2, "name": "jesy", "age": 23 ,"email":"jesy@gmail.com","course":"css" },
-    { "id": 2, "name": "keerththy", "age": 25,"email":"keerththy@gmail.com","course":"javascript"  }
+ 
+  { "id": 2, "name": "jesy", "age": 23 ,"email":"jesy@gmail.com","course":"css" }
+    
 ]

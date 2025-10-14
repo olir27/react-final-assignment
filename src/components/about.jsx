@@ -1,12 +1,13 @@
 import '../style.css/about.css'
 import {Link} from 'react-router-dom'
+import img from '../assets/uki1.png'
 
 export default function About(){
     return(
         <>
         <div id="about">
             <div id="text-image">
-               <img src="src/assets/uki image.png" alt="" id="about-image"></img>
+               <img src={img} alt="" id="about-image"></img>
                <div>
                 <div id="abouttext">About our UKI</div>
                 <h1 style={{marginLeft:"40px"}}>Uki Technology School, an initiative by Yarl IT Hub, offers scholarship-based and part-time accelerator programs <br></br> designed to equip students with in-demand tech skills.<br></br> The programs specifically target students in the Northern Province of Sri Lanka who have completed <br></br> their Advanced Level (A/L) examinations but lack access to university or vocational training opportunities.
